@@ -1,16 +1,22 @@
-## Hi there 👋
+# Siddhesh Garge
 
-<!--
-**SiddheshGarge/SiddheshGarge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Architect | AI Architect | Cloud & Full Stack Solutions**
 
-Here are some ideas to get you started:
+I build production AI systems for enterprise teams — agentic AI, RAG and LLMOps on Java, Spring Boot, AWS and Azure. 11 years across BFSI, travel and enterprise platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI-powered customer support in production: **45% less manual ticket handling, 70% faster responses**
+- Architect for cloud-native microservices at scale, with observability, guardrails and cost controls for LLM workloads
+- Currently contributing to open source in the Java AI ecosystem
+
+## Tech stack
+
+Java · Spring Boot · Spring AI · LangChain · OpenAI GPT-4 · RAG systems · Prompt engineering · LLMOps · AWS · Azure · Microservices · REST APIs · React
+
+## Open source
+
+- [Spring AI](https://github.com/spring-projects/spring-ai/pull/7701) — configuration metadata for `spring.ai.model.decision`
+- [bootcheck](https://github.com/Michaldoroz7/bootcheck/pull/20) — ProjectModel and Maven pom loader
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/siddhesh-garge-385b25a8) · Pune, India
